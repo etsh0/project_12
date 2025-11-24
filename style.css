@@ -1,0 +1,18 @@
+.active {
+  color: white;  
+  border-bottom: 2px solid #ADD74E;
+  animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0.4; }
+}
+
+span.correct {
+    color: white;
+}
+span.incorrect {
+    color: #cb3439;
+    border: 1px solid black;
+    background-color: #ce8083;
+}
